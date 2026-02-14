@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE DOLLHOUSE: LAST CALL</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0612;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            font-family: 'VT323', monospace;
+        }
+
+        #game-container {
+            position: relative;
+            image-rendering: pixelated;
+            image-rendering: crisp-egdes;
+        }
+
+        canvas {
+            display: block;
+            image-rendering: pixelated !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+
+    <!-- Data -->
+    <script src="data/ingredients.js"></script>
+    <script src="data/visitors.js"></script>
+    <script src="data/events.js"></script>
+    <script src="data/overhear.js"></script>
+
+    <!-- Scenes -->
+    <script src="scenes/BootScene.js"></script>
+    <script src="scenes/NightScene.js"></script>
+    <script src="scenes/EndNightScene.js"></script>
+
+    <!-- Game Config -->
+    <script src="game.js"></script>
+</body>
+</html>
